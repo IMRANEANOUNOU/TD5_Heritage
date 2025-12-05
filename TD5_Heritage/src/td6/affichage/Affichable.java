@@ -1,0 +1,4 @@
+package td6.affichage;
+public interface Affichable {
+	void afficher();
+}

@@ -1,0 +1,4 @@
+package td6.paiement;
+public interface MoyenPaiement {
+	void payer(double montant);
+}
